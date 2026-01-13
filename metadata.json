@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editor",
+  "description": "Smart photo editing powered by Gemini 2.5 Flash. Blur faces, remove objects, and edit images with natural language prompts.",
+  "requestFramePermissions": []
+}
